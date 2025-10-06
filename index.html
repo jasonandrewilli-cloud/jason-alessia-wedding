@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jason & Alessia – 8 Feb 2027</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#F8F4F0;--gold:#C9A467;--char:#222}
+*{box-sizing:border-box;margin:0;font-family:'Inter',sans-serif}
+body{background:var(--ivory);color:var(--char);text-align:center}
+.hero{height:100vh;background:url(https://source.unsplash.com/1600x900/?manila,bay,sunset) center/cover;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#fff}
+.petal{position:fixed;width:12px;height:12px;background:#ffcdd2;border-radius:0 100%;opacity:.8;animation:fall 12s linear infinite;pointer-events:none;z-index:99}
+@keyframes fall{0%{transform:translateY(-10vh) rotate(0)}100%{transform:translateY(110vh) rotate(720deg)}}
+h1{font-family:'Playfair Display',serif;font-size:4rem;margin-bottom:.5rem}
+.rsvp-btn{display:inline-block;margin-top:2rem;background:var(--gold);color:#fff;padding:1rem 2.5rem;border-radius:30px;text-decoration:none;font-weight:bold}
+section{padding:4rem 1rem;max-width:800px;margin:auto}
+.card{background:#fff;padding:2rem;margin:1rem 0;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+</style>
+</head>
+<body>
+
+<!-- petals -->
+<script>
+for(let i=0;i<20;i++)document.write(`<div class="petal" style="left:${Math.random()*100}%;animation-delay:${Math.random()*12}s"></div>`);
+</script>
+
+<section class="hero">
+  <div>
+    <h1>Jason & Alessia</h1>
+    <p style="font-size:1.5rem;letter-spacing:2px">8 February 2027 – Manila, Philippines</p>
+    <a class="rsvp-btn" href="mailto:jasonandalessia@example.com?subject=RSVP Save-the-Date">RSVP by e-mail</a>
+  </div>
+</section>
+
+<section>
+  <h2 style="color:var(--gold)">Dress Code</h2>
+  <div class="card">Suits & cocktail dresses, elegant. Temperature ~26 °C – lightweight fabrics recommended.</div>
+</section>
+
+<section>
+  <h2 style="color:var(--gold)">Swiss-Guest Cheat-Sheet</h2>
+  <div class="card">
+    <ul style="text-align:left">
+      <li>Visa: 30-day visa-free on arrival for CH passport</li>
+      <li>Flights: ZUR–MNL via Singapore or Bangkok</li>
+      <li>Money: Withdraw PHP with neon/Revolut card</li>
+      <li>Weather: Dry season 24-30 °C – bring sun-block</li>
+    </ul>
+  </div>
+</section>
+
+<footer style="padding:2rem;font-size:.8rem;opacity:.7">Formal invitation to follow. Can’t wait to celebrate with you!</footer>
+</body>
+</html>
